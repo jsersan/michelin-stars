@@ -1,8 +1,5 @@
 Mapa interactivo de **restaurantes con Estrella Michelin** y **hoteles de lujo** en España. El proyecto combina una interfaz web estática con Google Maps, datos en JSON y scripts de Python para la extracción y geocodificación de la información.
 
-![Vista previa del mapa](Captura%20de%20pantalla%202026-01-02%20a%20las%2023.01.12.png)
-
----
 
 ## ✨ Características
 
